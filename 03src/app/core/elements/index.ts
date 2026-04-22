@@ -1,0 +1,5 @@
+export { RectangleElement } from './RectangleElement'
+export { CircleElement } from './CircleElement'
+export { TextElement } from './TextElement'
+export { ImageElement } from './ImageElement'
+export { ElementRegistry } from './ElementRegistry'

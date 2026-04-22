@@ -1,0 +1,3 @@
+error: multiple workspace roots found in the same workspace:
+  D:\other\Matrix\03src\src-tauri
+  D:\other\Matrix\03src
